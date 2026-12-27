@@ -1,0 +1,24 @@
+{
+  "name": "vue-weekly-mission",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "deploy:week1": "gh-pages -d week1 -e  week1",
+    "deploy:home": "gh-pages -d home --add"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jia-yiii/vue-weekly-mission.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jia-yiii/vue-weekly-mission/issues"
+  },
+  "homepage": "https://github.com/jia-yiii/vue-weekly-mission#readme",
+  "description": "",
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
