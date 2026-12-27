@@ -128,7 +128,7 @@ const pickedPd = ref(null);
                       <del>{{ pickedPd.origin_price }}</del>
                     </p>
                     <p class="card-text mx-2">{{ pickedPd.price }}</p>
-                    元 / {{ pickedPd.unit }}
+                    元
                   </div>
                 </div>
               </div>
